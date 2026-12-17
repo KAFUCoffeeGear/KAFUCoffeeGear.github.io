@@ -33,22 +33,22 @@ Todo está en la lista `productos`, al inicio del `<script>` de `index.html`:
 | Kit de accesorios espresso | por confirmar |
 | Estación de espresso | por confirmar |
 | Estación de espresso compacta | por confirmar |
-| Distribuidor de café | por confirmar |
+| Tamper 58 mm | por confirmar |
 | Portafiltro con mango de madera | por confirmar |
-| Knockbox redondo | por confirmar |
-| Knockbox de cajón | por confirmar |
-| Tetera eléctrica cuello de cisne | $129,99 |
+| Knock box redondo | por confirmar |
+| Knock box de madera | por confirmar |
+| Tetera eléctrica con control de temperatura | $129,99 |
 | Tetera cuello de cisne de estufa | por confirmar |
-| Dripper cónico 02 | por confirmar |
-| Servidor de vidrio | por confirmar |
-| Cafetera de vidrio con filtro de acero | por confirmar |
-| Cafetera de vidrio con collar negro | por confirmar |
-| Filtros de papel cónicos | por confirmar |
-| Filtros de papel cuadrados | por confirmar |
+| Dripper V60 | por confirmar |
+| Server 400 ml | por confirmar |
+| Cafetera Chemex de madera | por confirmar |
+| Cafetera Chemex negra | por confirmar |
+| Filtros para Chemex media luna | por confirmar |
+| Filtros para Chemex cuadrados | por confirmar |
 | Prensa francesa | por confirmar |
-| Cafetera moka | por confirmar |
-| Taza de vidrio doble pared | por confirmar |
-| Vaso de vidrio doble pared | por confirmar |
+| Moka italiana | por confirmar |
+| Taza de vidrio doble fondo | por confirmar |
+| Vaso de vidrio doble fondo | por confirmar |
 | Vaso de vidrio montaña | por confirmar |
 | Vaso de vidrio con tapa de bambú | por confirmar |
 | Frasco de vidrio para café | por confirmar |
@@ -56,7 +56,9 @@ Todo está en la lista `productos`, al inicio del `<script>` de `index.html`:
 ## Pendiente antes de aprobar
 
 - Precios del resto de productos.
-- Nombres provisionales de los productos nuevos (puestos a partir de las fotos).
+- Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
+  prensa francesa, vasos montaña y bambú, y frasco (provisionales).
+- Foto del portafiltro: el mango sale del cuadro; falta una foto centrada.
 - Productos por identificar: piezas blancas apiladas (foto), jarra para leche,
   alfombrilla de barra y báscula que aparecen en las fotos.
 - Datos marcados "Por confirmar" en las fichas.
