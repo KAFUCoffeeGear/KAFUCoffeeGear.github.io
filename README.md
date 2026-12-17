@@ -30,16 +30,35 @@ Todo está en la lista `productos`, al inicio del `<script>` de `index.html`:
 
 | Producto | Precio |
 |---|---|
-| Tetera eléctrica cuello de cisne | $129,99 |
 | Kit de accesorios espresso | por confirmar |
 | Estación de espresso | por confirmar |
-| Knockbox | por confirmar |
+| Estación de espresso compacta | por confirmar |
+| Distribuidor de café | por confirmar |
 | Portafiltro con mango de madera | por confirmar |
+| Knockbox redondo | por confirmar |
+| Knockbox de cajón | por confirmar |
+| Tetera eléctrica cuello de cisne | $129,99 |
+| Tetera cuello de cisne de estufa | por confirmar |
+| Dripper cónico 02 | por confirmar |
+| Servidor de vidrio | por confirmar |
+| Cafetera de vidrio con filtro de acero | por confirmar |
+| Cafetera de vidrio con collar negro | por confirmar |
+| Filtros de papel cónicos | por confirmar |
+| Filtros de papel cuadrados | por confirmar |
+| Prensa francesa | por confirmar |
 | Cafetera moka | por confirmar |
+| Taza de vidrio doble pared | por confirmar |
+| Vaso de vidrio doble pared | por confirmar |
+| Vaso de vidrio montaña | por confirmar |
+| Vaso de vidrio con tapa de bambú | por confirmar |
+| Frasco de vidrio para café | por confirmar |
 
 ## Pendiente antes de aprobar
 
 - Precios del resto de productos.
+- Nombres provisionales de los productos nuevos (puestos a partir de las fotos).
+- Productos por identificar: piezas blancas apiladas (foto), jarra para leche,
+  alfombrilla de barra y báscula que aparecen en las fotos.
 - Datos marcados "Por confirmar" en las fichas.
 - Confirmar número de WhatsApp (+593 98 096 8962).
 - Tiempos de envío y formas de pago.
