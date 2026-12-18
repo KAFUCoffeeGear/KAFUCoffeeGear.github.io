@@ -53,6 +53,20 @@ Precios en USD (2026-12-18).
 | Vaso de vidrio montaña | $4,99 |
 | Vaso de vidrio con tapa de bambú | $11,99 |
 | Frasco de vidrio para café | $14,99 |
+| Tamper simple | $14,99 |
+| Anillo dosificador negro | $7,99 |
+| Anillo dosificador plateado | $7,99 |
+| Vaso dosificador | $4,99 |
+| WDT retráctil | $29,99 |
+| WDT con base | $24,99 |
+| Base de tampeo | $11,99 |
+| Base de tampeo doble | $14,99 |
+| Kit spray con plato | $4,99 |
+| Dripper V60 armable | $14,99 |
+| Kit barista 8 en 1 | $128,99 |
+| Tomatodo personalizado | $11,99 |
+| Balanza Brew Scale | $24,99 |
+| Balanza Brew Scale 2.0 | $39,99 |
 
 ## Medidas
 
