@@ -44,8 +44,9 @@ Precios en USD (2026-12-18).
 | Dripper V60 (plástico) | $10,99 |
 | Dripper tipo origami de cerámica | $39,99 |
 | Server 400 ml | $11,99 |
-| Cafetera Chemex de madera | 400 ml $24,99 · 600 ml $27,99 |
-| Cafetera Chemex negra | 400 ml $24,99 · 600 ml $27,99 |
+| Cafetera Chemex de madera 400 ml | $24,99 |
+| Cafetera Chemex negra 600 ml | $27,99 |
+| Cafetera Chemex negra 400 ml | $24,99 |
 | Filtros para Chemex media luna (40 u.) | $7,99 |
 | Filtros para Chemex cuadrados (40 u.) | $7,99 |
 | Prensa francesa | $17,99 |
@@ -56,6 +57,11 @@ Precios en USD (2026-12-18).
 | Vaso de vidrio con tapa de bambú | $11,99 |
 | Frasco de vidrio para café | $14,99 |
 
+## Medidas
+
+- Productos de espresso: 58 mm, salvo el portafiltro (51 mm y 54 mm).
+- Chemex de madera: solo 400 ml. Chemex negra: 400 ml y 600 ml.
+
 ## Pago y envío
 
 - Pago: transferencia bancaria.
@@ -63,7 +69,6 @@ Precios en USD (2026-12-18).
 
 ## Pendiente antes de aprobar
 
-- Qué colores de Chemex vienen en 400 ml y en 600 ml.
 - Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
   prensa francesa, vasos montaña y bambú, y frasco (provisionales).
 - Foto del portafiltro: el mango sale del cuadro; falta una foto centrada.
