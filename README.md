@@ -32,8 +32,7 @@ Precios en USD (2026-12-18).
 
 | Producto | Precio |
 |---|---|
-| Kit de accesorios espresso (kit grande) | $69,99 |
-| Estación de espresso | por confirmar |
+| Estación de espresso (con accesorios, 2 fotos) | $69,99 |
 | Estación de espresso compacta | $37,99 |
 | Tamper 58 mm | $19,99 |
 | Portafiltro con mango de madera | $44,99 |
@@ -59,8 +58,7 @@ Precios en USD (2026-12-18).
 
 ## Pendiente antes de aprobar
 
-- Precio de la estación de espresso y del vaso montaña.
-- Confirmar si "kit de espresso grande" y "estación de espresso" son el mismo producto.
+- Precio del vaso montaña.
 - Qué colores de Chemex vienen en 400 ml y en 600 ml.
 - Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
   prensa francesa, vasos montaña y bambú, y frasco (provisionales).

@@ -90,6 +90,12 @@ dialog::backdrop{background:rgb(44 48 58 / .72)}
 .ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .ficha .img{aspect-ratio:4/5;background:#2C303A}
 .ficha .img img{height:100%;object-fit:cover}
+.minis{display:flex;gap:8px;padding:8px}
+.minis:empty{display:none}
+.minis button{width:64px;height:64px;padding:0;border:2px solid transparent;background:none;cursor:pointer}
+.minis button[aria-pressed=true]{border-color:var(--ink)}
+.minis button:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+.minis img{width:100%;height:100%;object-fit:cover}
 .ficha .txt{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;gap:20px}
 .ficha h2{font:600 clamp(32px,4.4vw,56px)/0.98 Poppins;letter-spacing:-0.04em}
 .ficha .uso{color:var(--suave);font-size:17px}
@@ -190,7 +196,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 <dialog id="ficha" aria-labelledby="f-nombre">
   <button class="cerrar" aria-label="Cerrar">×</button>
   <div class="ficha">
-    <div class="img"><img id="f-img" alt=""></div>
+    <div class="galeria"><div class="img"><img id="f-img" alt=""></div><div class="minis" id="f-minis"></div></div>
     <div class="txt">
       <p class="cat" id="f-cat"></p>
       <h2 id="f-nombre"></h2>
@@ -209,15 +215,12 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   const WA = "593980968962";
   const productos = [
     // ---- Espresso ----
-    { id:"kit-espresso", nombre:"Kit de accesorios espresso", cat:"Espresso", img:"kit-espresso",
-      uso:"Las piezas para preparar la pastilla y servir un espresso parejo.",
-      ficha:[["Incluye","Tamper, distribuidor, WDT"],["Además","Anillo, malla, brocha, aguja"],["Color","Negro"],["Medida","Por confirmar"]], precio:69.99 },
     { id:"tamper", nombre:"Tamper 58 mm", cat:"Espresso", img:"tamper",
       uso:"Apisona el café en el portafiltro de forma pareja.",
       ficha:[["Diámetro","58 mm"],["Base","Acero"],["Mango","Negro"]], precio:19.99 },
-    { id:"estacion", nombre:"Estación de espresso", cat:"Espresso", img:"estacion",
-      uso:"Cada pieza en su lugar: portafiltro, tamper y accesorios a la mano.",
-      ficha:[["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:null },
+    { id:"estacion", nombre:"Estación de espresso", cat:"Espresso", img:"estacion", fotos:["estacion","kit-espresso"],
+      uso:"Estación con todos los accesorios para preparar la pastilla: cada pieza en su lugar.",
+      ficha:[["Incluye","Estación, tamper, distribuidor, WDT"],["Además","Anillo, malla, brocha, aguja"],["Color","Negro"],["Medidas","Por confirmar"]], precio:69.99 },
     { id:"estacion-compacta", nombre:"Estación de espresso compacta", cat:"Espresso", img:"estacion-compacta",
       uso:"Base lineal para el distribuidor, el tamper y el portafiltro.",
       ficha:[["Espacios","3"],["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:37.99 },
@@ -322,11 +325,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     const b = e.target.closest("button[data-id]"); if (!b) return;
     const p = productos.find(x => x.id === b.dataset.id);
     $("f-img").src = `img/${p.img}.jpg`; $("f-img").alt = p.nombre;
+    const fotos = p.fotos || [];
+    $("f-minis").innerHTML = fotos.length > 1 ? fotos.map((f, i) => `<button type="button" data-f="${esc(f)}" aria-pressed="${i === 0}" aria-label="Foto ${i + 1} de ${esc(p.nombre)}"><img src="img/${esc(f)}.jpg" alt=""></button>`).join("") : "";
     $("f-cat").textContent = p.cat; $("f-nombre").textContent = p.nombre; $("f-uso").textContent = p.uso;
     $("f-tabla").innerHTML = p.ficha.map(([k, v]) => `<div><span>${esc(k)}</span><span>${esc(v)}</span></div>`).join("");
     $("f-precio").textContent = precioDe(p);
     $("f-pedir").href = wa(p);
     dlg.showModal();
+  });
+  $("f-minis").addEventListener("click", e => {
+    const b = e.target.closest("button[data-f]"); if (!b) return;
+    $("f-img").src = `img/${b.dataset.f}.jpg`;
+    $("f-minis").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
   });
   dlg.querySelector(".cerrar").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
