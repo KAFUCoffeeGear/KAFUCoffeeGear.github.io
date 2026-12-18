@@ -56,7 +56,8 @@ Precios en USD (2026-12-18).
 
 ## Medidas
 
-- Productos de espresso: 58 mm, salvo el portafiltro (53 mm).
+- Estación de espresso: 51, 53 y 58 mm; incluye accesorios, sin portafiltro.
+- Demás productos de espresso: 58 mm, salvo el portafiltro (54 mm).
 - Dripper V60: tamaños 01 y 02, mismo precio.
 - Estación compacta: se vende sola, sin los accesorios de la foto.
 - Chemex de madera: solo 400 ml. Chemex negra: 400 ml y 600 ml.
