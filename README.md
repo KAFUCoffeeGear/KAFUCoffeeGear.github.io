@@ -38,6 +38,7 @@ Todo está en la lista `productos`, al inicio del `<script>` de `index.html`:
 | Knock box redondo | por confirmar |
 | Knock box de madera | por confirmar |
 | Tetera eléctrica con control de temperatura | $129,99 |
+| Tetera eléctrica cuello de cisne | $64,99 |
 | Tetera cuello de cisne de estufa | por confirmar |
 | Dripper V60 | por confirmar |
 | Server 400 ml | por confirmar |
