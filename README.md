@@ -28,35 +28,40 @@ Todo está en la lista `productos`, al inicio del `<script>` de `index.html`:
 
 ## Precios confirmados
 
+Precios en USD (2026-12-18).
+
 | Producto | Precio |
 |---|---|
-| Kit de accesorios espresso | por confirmar |
+| Kit de accesorios espresso (kit grande) | $69,99 |
 | Estación de espresso | por confirmar |
-| Estación de espresso compacta | por confirmar |
-| Tamper 58 mm | por confirmar |
-| Portafiltro con mango de madera | por confirmar |
-| Knock box redondo | por confirmar |
-| Knock box de madera | por confirmar |
+| Estación de espresso compacta | $37,99 |
+| Tamper 58 mm | $19,99 |
+| Portafiltro con mango de madera | $44,99 |
+| Knock box redondo | $29,99 |
+| Knock box de madera | $39,99 |
 | Tetera eléctrica con control de temperatura | $129,99 |
 | Tetera eléctrica cuello de cisne | $64,99 |
-| Tetera cuello de cisne de estufa | por confirmar |
-| Dripper V60 | por confirmar |
-| Server 400 ml | por confirmar |
-| Cafetera Chemex de madera | por confirmar |
-| Cafetera Chemex negra | por confirmar |
-| Filtros para Chemex media luna | por confirmar |
-| Filtros para Chemex cuadrados | por confirmar |
-| Prensa francesa | por confirmar |
-| Moka italiana | por confirmar |
-| Taza de vidrio doble fondo | por confirmar |
-| Vaso de vidrio doble fondo | por confirmar |
+| Tetera cuello de cisne de estufa | $44,99 |
+| Dripper V60 (plástico) | $10,99 |
+| Dripper tipo origami de cerámica | $39,99 |
+| Server 400 ml | $11,99 |
+| Cafetera Chemex de madera | 400 ml $24,99 · 600 ml $27,99 |
+| Cafetera Chemex negra | 400 ml $24,99 · 600 ml $27,99 |
+| Filtros para Chemex media luna (40 u.) | $7,99 |
+| Filtros para Chemex cuadrados (40 u.) | $7,99 |
+| Prensa francesa | $17,99 |
+| Moka italiana | $34,99 |
+| Taza de vidrio doble fondo | $6,99 |
+| Vaso de vidrio doble fondo | $6,99 |
 | Vaso de vidrio montaña | por confirmar |
-| Vaso de vidrio con tapa de bambú | por confirmar |
-| Frasco de vidrio para café | por confirmar |
+| Vaso de vidrio con tapa de bambú | $11,99 |
+| Frasco de vidrio para café | $14,99 |
 
 ## Pendiente antes de aprobar
 
-- Precios del resto de productos.
+- Precio de la estación de espresso y del vaso montaña.
+- Confirmar si "kit de espresso grande" y "estación de espresso" son el mismo producto.
+- Qué colores de Chemex vienen en 400 ml y en 600 ml.
 - Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
   prensa francesa, vasos montaña y bambú, y frasco (provisionales).
 - Foto del portafiltro: el mango sale del cuadro; falta una foto centrada.

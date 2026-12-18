@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Catálogo Kafu Coffee Gear</title>
-<meta name="claude:search" content="Catálogo web de una tienda de equipos para preparar café de especialidad: tetera cuello de cisne, kit y estación de espresso, knockbox, cafetera moka y portafiltro. Se filtra por categoría, se abre la ficha de cada producto y se pide por WhatsApp. Estilo minimalista de hoja técnica: fotos reales sobre madera, fondo blanco, tipografía geométrica y cifras en mono. Muestra con precios por confirmar.">
+<meta name="claude:search" content="Catálogo web de una tienda de equipos para preparar café de especialidad: teteras cuello de cisne, drippers, Chemex, prensa francesa, moka, accesorios de espresso, tazas y vasos. Se filtra por categoría, se abre la ficha de cada producto y se pide por WhatsApp. Estilo minimalista de hoja técnica: fotos reales sobre madera, fondo blanco, tipografía geométrica y cifras en mono. Precios en dólares.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -162,7 +162,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 
   <section class="wrap" id="productos">
     <nav class="filtros" aria-label="Categorías"></nav>
-    <p class="aviso">Muestra · precios por confirmar</p>
+    <p class="aviso">Borrador · algunos datos por confirmar</p>
     <div class="grid"></div>
   </section>
 
@@ -211,25 +211,25 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     // ---- Espresso ----
     { id:"kit-espresso", nombre:"Kit de accesorios espresso", cat:"Espresso", img:"kit-espresso",
       uso:"Las piezas para preparar la pastilla y servir un espresso parejo.",
-      ficha:[["Incluye","Tamper, distribuidor, WDT"],["Además","Anillo, malla, brocha, aguja"],["Color","Negro"],["Medida","Por confirmar"]], precio:null },
+      ficha:[["Incluye","Tamper, distribuidor, WDT"],["Además","Anillo, malla, brocha, aguja"],["Color","Negro"],["Medida","Por confirmar"]], precio:69.99 },
     { id:"tamper", nombre:"Tamper 58 mm", cat:"Espresso", img:"tamper",
       uso:"Apisona el café en el portafiltro de forma pareja.",
-      ficha:[["Diámetro","58 mm"],["Base","Acero"],["Mango","Negro"]], precio:null },
+      ficha:[["Diámetro","58 mm"],["Base","Acero"],["Mango","Negro"]], precio:19.99 },
     { id:"estacion", nombre:"Estación de espresso", cat:"Espresso", img:"estacion",
       uso:"Cada pieza en su lugar: portafiltro, tamper y accesorios a la mano.",
       ficha:[["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:null },
     { id:"estacion-compacta", nombre:"Estación de espresso compacta", cat:"Espresso", img:"estacion-compacta",
       uso:"Base lineal para el distribuidor, el tamper y el portafiltro.",
-      ficha:[["Espacios","3"],["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:null },
+      ficha:[["Espacios","3"],["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:37.99 },
     { id:"portafiltro", nombre:"Portafiltro con mango de madera", cat:"Espresso", img:"portafiltro",
       uso:"Portafiltro de acero con mango de madera.",
-      ficha:[["Mango","Madera"],["Diámetro","Por confirmar"],["Compatible con","Por confirmar"]], precio:null },
+      ficha:[["Mango","Madera"],["Diámetro","Por confirmar"],["Compatible con","Por confirmar"]], precio:44.99 },
     { id:"knockbox", nombre:"Knock box redondo", cat:"Espresso", img:"knockbox",
       uso:"Para descartar la pastilla de café después de cada espresso.",
-      ficha:[["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:null },
+      ficha:[["Color","Negro"],["Material","Por confirmar"],["Medidas","Por confirmar"]], precio:29.99 },
     { id:"knockbox-cajon", nombre:"Knock box de madera", cat:"Espresso", img:"knockbox-madera",
       uso:"Cajón de acero con barra para descartar la pastilla, en caja de madera.",
-      ficha:[["Interior","Acero"],["Exterior","Madera"],["Medidas","Por confirmar"]], precio:null },
+      ficha:[["Interior","Acero"],["Exterior","Madera"],["Medidas","Por confirmar"]], precio:39.99 },
     // ---- Filtrado ----
     { id:"tetera", nombre:"Tetera eléctrica con control de temperatura", cat:"Filtrado", img:"tetera-electrica",
       uso:"Vierte con control y a la temperatura justa para tus métodos de filtrado.",
@@ -239,53 +239,57 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       ficha:[["Tipo","Eléctrica"],["Pico","Cuello de cisne"],["Color","Negro mate"],["Capacidad","Por confirmar"]], precio:64.99 },
     { id:"tetera-estufa", nombre:"Tetera cuello de cisne de estufa", cat:"Filtrado", img:"tetera-estufa",
       uso:"Pico fino para verter con control, en negro mate con mango tono madera.",
-      ficha:[["Pico","Cuello de cisne"],["Color","Negro mate"],["Capacidad","Por confirmar"],["Cocinas","Por confirmar"]], precio:null },
+      ficha:[["Pico","Cuello de cisne"],["Color","Negro mate"],["Capacidad","Por confirmar"],["Cocinas","Por confirmar"]], precio:44.99 },
     { id:"dripper", nombre:"Dripper V60", cat:"Filtrado", img:"dripper-v60",
       uso:"Para preparar café filtrado taza por taza.",
-      ficha:[["Tamaño","02"],["Forma","Cónica"],["Material","Por confirmar"]], precio:null },
+      ficha:[["Tamaño","02"],["Forma","Cónica"],["Material","Plástico"]], precio:10.99 },
+    { id:"dripper-origami", nombre:"Dripper tipo origami de cerámica", cat:"Filtrado", img:"dripper-origami",
+      uso:"Dripper de cerámica con pliegues tipo origami para café filtrado.",
+      ficha:[["Material","Cerámica"],["Colores","Negro, azul y rojo"],["Forma","Origami"]], precio:39.99 },
     { id:"servidor", nombre:"Server 400 ml", cat:"Filtrado", img:"server-400",
       uso:"Recibe el café filtrado y lo sirve, con marcas de medida.",
-      ficha:[["Material","Vidrio"],["Capacidad","400 ml"]], precio:null },
+      ficha:[["Material","Vidrio"],["Capacidad","400 ml"]], precio:11.99 },
     { id:"cafetera-acero", nombre:"Cafetera Chemex de madera", cat:"Filtrado", img:"chemex-madera",
       uso:"Collar de madera e incluye filtro de acero inoxidable, sin necesidad de papel.",
-      ficha:[["Collar","Madera"],["Filtro","Acero inoxidable"],["Capacidad","Por confirmar"]], precio:null },
+      ficha:[["Collar","Madera"],["Filtro","Acero inoxidable"],["400 ml","$24,99"],["600 ml","$27,99"]], precio:null, desde:24.99 },
     { id:"cafetera-negra", nombre:"Cafetera Chemex negra", cat:"Filtrado", img:"chemex-negra",
       uso:"Collar negro e incluye filtro de acero inoxidable, sin necesidad de papel.",
-      ficha:[["Collar","Negro"],["Filtro","Acero inoxidable"],["Capacidad","Por confirmar"]], precio:null },
+      ficha:[["Collar","Negro"],["Filtro","Acero inoxidable"],["400 ml","$24,99"],["600 ml","$27,99"]], precio:null, desde:24.99 },
     { id:"filtros-conicos", nombre:"Filtros para Chemex media luna", cat:"Filtrado", img:"filtro-media-luna",
       uso:"Filtros de papel en media luna para tu Chemex.",
-      ficha:[["Forma","Media luna"],["Color","Blanco"],["Unidades","Por confirmar"]], precio:null },
+      ficha:[["Forma","Media luna"],["Color","Blanco"],["Unidades","40"]], precio:7.99 },
     { id:"filtros-cuadrados", nombre:"Filtros para Chemex cuadrados", cat:"Filtrado", img:"filtro-cuadrado",
       uso:"Filtros de papel cuadrados para tu Chemex.",
-      ficha:[["Forma","Cuadrada"],["Color","Blanco"],["Unidades","Por confirmar"]], precio:null },
+      ficha:[["Forma","Cuadrada"],["Color","Blanco"],["Unidades","40"]], precio:7.99 },
     { id:"prensa", nombre:"Prensa francesa", cat:"Filtrado", img:"prensa-francesa",
       uso:"Café por inmersión: agrega, espera y presiona.",
-      ficha:[["Jarra","Vidrio con escala"],["Escala","Hasta 600 ml"],["Tapa","Metálica"]], precio:null },
+      ficha:[["Jarra","Vidrio con escala"],["Escala","Hasta 600 ml"],["Tapa","Metálica"]], precio:17.99 },
     // ---- Moka ----
     { id:"moka", nombre:"Moka italiana", cat:"Moka", img:"moka",
       uso:"Café concentrado preparado en la cocina.",
-      ficha:[["Acabado","Acero brillante"],["Capacidad","Por confirmar"],["Cocina","Por confirmar"]], precio:null },
+      ficha:[["Acabado","Acero brillante"],["Capacidad","Por confirmar"],["Cocina","Por confirmar"]], precio:34.99 },
     // ---- Tazas y vasos ----
     { id:"taza-doble", nombre:"Taza de vidrio doble fondo", cat:"Tazas y vasos", img:"taza-doble-pared",
       uso:"Taza de vidrio con asa y doble fondo.",
-      ficha:[["Material","Vidrio"],["Diseño","Doble fondo"],["Capacidad","Por confirmar"]], precio:null },
+      ficha:[["Material","Vidrio"],["Diseño","Doble fondo"],["Capacidad","Por confirmar"]], precio:6.99 },
     { id:"vaso-doble", nombre:"Vaso de vidrio doble fondo", cat:"Tazas y vasos", img:"vaso-doble-fondo",
       uso:"Vaso de vidrio con doble fondo.",
-      ficha:[["Material","Vidrio"],["Diseño","Doble fondo"],["Capacidad","Por confirmar"]], precio:null },
+      ficha:[["Material","Vidrio"],["Diseño","Doble fondo"],["Capacidad","Por confirmar"]], precio:6.99 },
     { id:"vaso-montana", nombre:"Vaso de vidrio montaña", cat:"Tazas y vasos", img:"vaso-montana",
       uso:"Vaso de vidrio con una montaña en el fondo.",
       ficha:[["Material","Vidrio"],["Capacidad","Por confirmar"]], precio:null },
     { id:"vaso-bambu", nombre:"Vaso de vidrio con tapa de bambú", cat:"Tazas y vasos", img:"vaso-bambu",
       uso:"Vaso alto con tapa de bambú y sorbete de vidrio, para bebidas frías.",
-      ficha:[["Tapa","Bambú"],["Sorbete","Vidrio"],["Capacidad","Por confirmar"]], precio:null },
+      ficha:[["Tapa","Bambú"],["Sorbete","Vidrio"],["Capacidad","Por confirmar"]], precio:11.99 },
     // ---- Accesorios ----
     { id:"frasco", nombre:"Frasco de vidrio para café", cat:"Accesorios", img:"frasco",
       uso:"Frasco de vidrio con tapa negra para guardar tu café en grano.",
-      ficha:[["Material","Vidrio"],["Cierre","Por confirmar"],["Capacidad","Por confirmar"]], precio:null },
+      ficha:[["Material","Vidrio"],["Cierre","Por confirmar"],["Capacidad","Por confirmar"]], precio:14.99 },
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const precio = p => p == null ? "$ —" : "$" + p.toFixed(2).replace(".", ",");
+  const precioDe = p => p.desde != null ? "Desde " + precio(p.desde) : precio(p.precio);
   const wa = p => `https://wa.me/${WA}?text=${encodeURIComponent(`Hola Kafu, me interesa: ${p.nombre}`)}`;
 
   const grid = document.querySelector(".grid");
@@ -298,7 +302,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
         <p class="uso">${esc(p.uso)}</p>
       </button>
       <div class="pie">
-        <span class="precio">${precio(p.precio)}</span>
+        <span class="precio">${precioDe(p)}</span>
         <a class="wa" href="${wa(p)}" target="_blank" rel="noopener">Pídelo por <b>WhatsApp</b></a>
       </div>
     </article>`).join("");
@@ -320,7 +324,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     $("f-img").src = `img/${p.img}.jpg`; $("f-img").alt = p.nombre;
     $("f-cat").textContent = p.cat; $("f-nombre").textContent = p.nombre; $("f-uso").textContent = p.uso;
     $("f-tabla").innerHTML = p.ficha.map(([k, v]) => `<div><span>${esc(k)}</span><span>${esc(v)}</span></div>`).join("");
-    $("f-precio").textContent = precio(p.precio);
+    $("f-precio").textContent = precioDe(p);
     $("f-pedir").href = wa(p);
     dlg.showModal();
   });
@@ -328,7 +332,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
   addEventListener("claude:export", e => e.detail.setRows(".grid", productos.map(p => ({
-    Producto: p.nombre, Categoría: p.cat, Uso: p.uso, Precio: precio(p.precio), Pedido: wa(p)
+    Producto: p.nombre, Categoría: p.cat, Uso: p.uso, Precio: precioDe(p), Pedido: wa(p)
   }))));
 }
 </script>
