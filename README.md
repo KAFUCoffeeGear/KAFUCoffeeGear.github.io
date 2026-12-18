@@ -52,7 +52,7 @@ Precios en USD (2026-12-18).
 | Moka italiana | $34,99 |
 | Taza de vidrio doble fondo | $6,99 |
 | Vaso de vidrio doble fondo | $6,99 |
-| Vaso de vidrio montaña | por confirmar |
+| Vaso de vidrio montaña | $4,99 |
 | Vaso de vidrio con tapa de bambú | $11,99 |
 | Frasco de vidrio para café | $14,99 |
 
@@ -63,7 +63,6 @@ Precios en USD (2026-12-18).
 
 ## Pendiente antes de aprobar
 
-- Precio del vaso montaña.
 - Qué colores de Chemex vienen en 400 ml y en 600 ml.
 - Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
   prensa francesa, vasos montaña y bambú, y frasco (provisionales).
