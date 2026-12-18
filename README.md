@@ -56,6 +56,11 @@ Precios en USD (2026-12-18).
 | Vaso de vidrio con tapa de bambú | $11,99 |
 | Frasco de vidrio para café | $14,99 |
 
+## Pago y envío
+
+- Pago: transferencia bancaria.
+- Envíos a todo Ecuador en 24 a 48 horas.
+
 ## Pendiente antes de aprobar
 
 - Precio del vaso montaña.
@@ -67,6 +72,5 @@ Precios en USD (2026-12-18).
   alfombrilla de barra y báscula que aparecen en las fotos.
 - Datos marcados "Por confirmar" en las fichas.
 - Confirmar número de WhatsApp (+593 98 096 8962).
-- Tiempos de envío y formas de pago.
 
 Diseño: sistema visual "La hoja del barista" (repositorio de diseño de Kafu, `DESIGN.md`).

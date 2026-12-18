@@ -107,13 +107,17 @@ dialog::backdrop{background:rgb(44 48 58 / .72)}
 .pc{color:var(--suave);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
 .ficha .precio{font-size:36px}
 .pedir{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--ink);color:var(--bg);text-decoration:none;font:600 16px/1 Poppins}
+.pedir.azul{background:var(--acento);color:light-dark(#FFFFFF,#2C303A);letter-spacing:.08em}
+.ordenar{color:var(--acento);font:600 14px/1 Poppins;letter-spacing:.08em;text-decoration:none;padding:15px 0}
+.condiciones{color:var(--suave);font-size:13px;margin-top:-8px}
 .cerrar{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:var(--bg);color:var(--ink);font:400 26px/1 Poppins;cursor:pointer}
 @media(max-width:700px){.ficha{grid-template-columns:minmax(0,1fr)}.ficha .img{aspect-ratio:1}}
 
 /* Datos para comprar */
 .comprar{background:#2C303A;color:#FFFFFF;padding:clamp(56px,8vw,96px) 0}
 .comprar h2{font:600 clamp(32px,5vw,64px)/1 Poppins;letter-spacing:-0.04em;max-width:14ch}
-.pasos{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
+.pasos{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 40px}
+@media(max-width:1000px){.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pasos li{border-top:2px solid #FFFFFF;padding-top:18px}
 .pasos b{display:block;font:500 36px/1 "Geist Mono",monospace;color:#9DB0FF}
 .pasos strong{display:block;margin-top:14px;font:600 20px/1.2 Poppins}
@@ -126,7 +130,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 
 @media(prefers-reduced-motion:reduce){.prod .img img{transition:none}}
 @media print{
-  header,.filtros,dialog,.pie .wa,.comprar .pedir{display:none!important}
+  header,.filtros,dialog,.pie .ordenar,.comprar .pedir{display:none!important}
   .prod{break-inside:avoid}
   .grid{grid-template-columns:repeat(2,1fr)}
 }
@@ -160,7 +164,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="hero">
   <section class="wrap portada">
     <h1>Coffee gear accesible para todos.</h1>
-    <p>Equipo para preparar mejor café en casa. Elige, revisa la ficha y pídelo por WhatsApp. Envíos a todo Ecuador.</p>
+    <p>Equipo para preparar mejor café en casa. Elige, revisa la ficha y ordénalo por WhatsApp. Pago por transferencia y envíos a todo Ecuador en 24 a 48 horas.</p>
     <a class="ver" href="#productos">Ver productos ↓</a>
   </section>
   <div class="foto-portada"><img src="img/portada.jpg" alt="Estación de espresso con portafiltro de mango de madera, tamper y accesorios sobre una mesa de madera"></div>
@@ -177,10 +181,11 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <h2>Así haces tu pedido</h2>
       <ol class="pasos">
         <li><b>01</b><strong>Elige</strong><span>Toca el producto y revisa su ficha.</span></li>
-        <li><b>02</b><strong>Escríbenos</strong><span>El botón abre WhatsApp con el producto ya escrito.</span></li>
-        <li><b>03</b><strong>Recíbelo</strong><span>Enviamos a todo Ecuador. Tiempos y pagos: por confirmar.</span></li>
+        <li><b>02</b><strong>Ordena</strong><span>Toca ORDENAR: se abre WhatsApp con el producto ya escrito.</span></li>
+        <li><b>03</b><strong>Paga</strong><span>Por transferencia bancaria.</span></li>
+        <li><b>04</b><strong>Recíbelo</strong><span>Enviamos a todo Ecuador en 24 a 48 horas.</span></li>
       </ol>
-      <a class="pedir" href="https://wa.me/593980968962" target="_blank" rel="noopener">Pídelo por WhatsApp</a>
+      <a class="pedir" href="https://wa.me/593980968962" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
       <p class="tel mono">+593 98 096 8962</p>
     </div>
   </section>
@@ -203,7 +208,8 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <p class="uso" id="f-uso"></p>
       <div class="tabla" id="f-tabla"></div>
       <div><p class="pc mono">Precio</p><p class="precio" id="f-precio"></p></div>
-      <a class="pedir" id="f-pedir" target="_blank" rel="noopener">Pídelo por WhatsApp</a>
+      <a class="pedir azul" id="f-pedir" target="_blank" rel="noopener">ORDENAR</a>
+      <p class="condiciones">Pago por transferencia bancaria · Envío en 24 a 48 horas a todo Ecuador.</p>
     </div>
   </div>
 </dialog>
@@ -306,7 +312,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       </button>
       <div class="pie">
         <span class="precio">${precioDe(p)}</span>
-        <a class="wa" href="${wa(p)}" target="_blank" rel="noopener">Pídelo por <b>WhatsApp</b></a>
+        <a class="ordenar" href="${wa(p)}" target="_blank" rel="noopener" aria-label="Ordenar ${esc(p.nombre)} por WhatsApp">ORDENAR</a>
       </div>
     </article>`).join("");
 
