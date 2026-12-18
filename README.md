@@ -61,7 +61,7 @@ Precios en USD (2026-12-18).
 | WDT con base | $24,99 |
 | Base de tampeo | $11,99 |
 | Base de tampeo doble | $14,99 |
-| Kit spray con plato | $4,99 |
+| Kit plato y rociador | $4,99 |
 | Dripper V60 armable | $14,99 |
 | Kit barista 8 en 1 | $128,99 |
 | Tomatodo personalizado | $11,99 |
