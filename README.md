@@ -73,6 +73,5 @@ Precios en USD (2026-12-18).
   prensa francesa, vasos montaña y bambú, y frasco (provisionales).
 - Productos por identificar: piezas blancas apiladas (foto), jarra para leche,
   alfombrilla de barra y báscula que aparecen en las fotos.
-- Datos marcados "Por confirmar" en las fichas.
 
 Diseño: sistema visual "La hoja del barista" (repositorio de diseño de Kafu, `DESIGN.md`).
