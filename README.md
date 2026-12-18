@@ -65,6 +65,7 @@ Precios en USD (2026-12-18).
 | Dripper V60 armable | $14,99 |
 | Kit barista 8 en 1 | $128,99 |
 | Tomatodo personalizado | $11,99 |
+| Taza de cata (por unidad) | $4,99 |
 | Balanza Brew Scale | $24,99 |
 | Balanza Brew Scale 2.0 | $39,99 |
 
