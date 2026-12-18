@@ -71,10 +71,8 @@ Precios en USD (2026-12-18).
 
 - Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
   prensa francesa, vasos montaña y bambú, y frasco (provisionales).
-- Foto del portafiltro: el mango sale del cuadro; falta una foto centrada.
 - Productos por identificar: piezas blancas apiladas (foto), jarra para leche,
   alfombrilla de barra y báscula que aparecen en las fotos.
 - Datos marcados "Por confirmar" en las fichas.
-- Confirmar número de WhatsApp (+593 98 096 8962).
 
 Diseño: sistema visual "La hoja del barista" (repositorio de diseño de Kafu, `DESIGN.md`).
