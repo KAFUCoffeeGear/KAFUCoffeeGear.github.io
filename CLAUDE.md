@@ -3,11 +3,13 @@
 Catálogo web de Kafu Coffee Gear (contenido en español de Ecuador, precios en USD).
 
 ## Regla de publicación (obligatoria)
-- El catálogo está en **borrador** hasta que el dueño de Kafu lo apruebe de forma
-  explícita en la conversación, por ejemplo "apruebo publicar el catálogo".
-- Sin esa aprobación: **no** hacer público el repositorio, **no** activar GitHub Pages,
-  **no** agregar workflows de despliegue, **no** subir el sitio a ningún otro servicio
-  y **no** compartir públicamente ningún link de vista previa.
+- Publicado el 2026-12-18 con aprobación explícita del dueño. Todo lo que se sube a
+  `main` queda público al instante: confirmar con el dueño los cambios importantes.
+- Para una nueva versión en borrador, trabajar en otra rama y no subirla a `main`
+  hasta que el dueño la apruebe de forma explícita.
+- Sin aprobación del dueño: **no** subir a `main` cambios importantes, **no** agregar
+  workflows de despliegue, **no** subir el sitio a ningún otro servicio y **no** compartir
+  públicamente links de vista previa de borradores.
 - Pedir permiso no cuenta como aprobación. La aprobación vale para la versión revisada;
   cada nueva publicación con cambios importantes se vuelve a confirmar.
 - Al publicar, seguir los pasos de `README.md`, quitar el `noindex` y actualizar el estado.

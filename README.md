@@ -3,20 +3,15 @@
 Catálogo web de **kāfu · COFFEE GEAR**: productos, fichas, precios en USD y pedido por
 WhatsApp. Página única (`index.html`) con fotos en `img/`.
 
-## Estado: BORRADOR (no publicado)
+## Estado: PUBLICADO (2026-12-18)
 
-Este repositorio es **privado** y GitHub Pages está **desactivado**. Mientras el estado
-diga "Borrador", el catálogo no se publica en ningún lado.
+Aprobado por el dueño de Kafu el 2026-12-18. Repositorio público con GitHub Pages
+desde `main` / root.
 
-Solo se publica cuando el dueño de Kafu lo aprueba de forma explícita. Al aprobarlo:
+Link: https://ismaelnaranjo2007-droid.github.io/Catalogo-KAFU/
 
-1. Cambiar el estado de este README a "Publicado" con la fecha y quitar de `index.html`
-   la línea `<meta name="robots" content="noindex">` (evita que Google indexe el borrador).
-2. Hacer público el repositorio (Settings → General → Change visibility). En el plan
-   gratuito de GitHub, Pages necesita un repositorio público.
-3. Activar Pages (Settings → Pages → Deploy from a branch → `main` / root).
-4. El link queda en `https://ismaelnaranjo2007-droid.github.io/Catalogo-KAFU/`
-   (o el dominio propio, si se configura).
+Cada cambio que se suba a `main` se publica solo en ese link. Los cambios importantes
+se confirman con el dueño antes de subirlos.
 
 ## Cómo cambiar precios o productos
 
@@ -67,10 +62,8 @@ Precios en USD (2026-12-18).
 - Pago: transferencia bancaria.
 - Envíos a todo Ecuador en 24 a 48 horas.
 
-## Pendiente antes de aprobar
+## Pendiente
 
-- Nombres confirmados por el dueño (2026-12-17), salvo estación compacta, tetera de estufa,
-  prensa francesa, vasos montaña y bambú, y frasco (provisionales).
 - Productos por identificar: piezas blancas apiladas (foto), jarra para leche,
   alfombrilla de barra y báscula que aparecen en las fotos.
 
