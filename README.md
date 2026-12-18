@@ -8,7 +8,9 @@ WhatsApp. Página única (`index.html`) con fotos en `img/`.
 Aprobado por el dueño de Kafu el 2026-12-18. Repositorio público con GitHub Pages
 desde `main` / root.
 
-Link: https://ismaelnaranjo2007-droid.github.io/Catalogo-KAFU/
+Link: https://kafucoffeegear.github.io/
+
+Repositorio: KAFUCoffeeGear/kafucoffeegear.github.io (movido desde la cuenta personal el 2026-12-18).
 
 Cada cambio que se suba a `main` se publica solo en ese link. Los cambios importantes
 se confirman con el dueño antes de subirlos.
