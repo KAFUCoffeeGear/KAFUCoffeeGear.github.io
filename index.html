@@ -109,6 +109,10 @@ dialog::backdrop{background:rgb(44 48 58 / .72)}
 .pedir.azul{background:var(--acento);color:light-dark(#FFFFFF,#2C303A);letter-spacing:.08em}
 .ordenar{color:var(--acento);font:600 14px/1 Poppins;letter-spacing:.08em;text-decoration:none;padding:15px 0}
 .condiciones{color:var(--suave);font-size:13px;margin-top:-8px}
+.condiciones a{color:var(--acento)}
+.tachado{text-decoration:line-through;text-decoration-thickness:2px;color:var(--suave)}
+.agotado{color:var(--suave);font:600 14px/1 Poppins;letter-spacing:.08em;padding:15px 0}
+.pedir.off{background:none;border:2px solid var(--suave);color:var(--suave);letter-spacing:.08em;cursor:default}
 .cerrar{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:var(--bg);color:var(--ink);font:400 26px/1 Poppins;cursor:pointer}
 @media(max-width:700px){.ficha{grid-template-columns:minmax(0,1fr)}.ficha .img{aspect-ratio:1}}
 
@@ -306,7 +310,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       ficha:[["Tamaño","01"],["Material","Aluminio"],["Forma","Cónica"],["Filtro","Papel V60"]], precio:14.99 },
     { id:"kit-barista", nombre:"Kit barista 8 en 1", cat:"Filtrado", img:"kit-barista",
       uso:"Todo para preparar café filtrado en casa o de viaje. Incluye V60, server, paquete de filtros, molino manual de acero, Balanza Brew Scale, cuchara medidora y tetera cuello de cisne manual.",
-      ficha:[["Molino","Manual de acero"],["Balanza","Brew Scale"],["Tetera","Cuello de cisne manual"],["Además","V60, server, filtros, cuchara"]], precio:128.99 },
+      ficha:[["Molino","Manual de acero"],["Balanza","Brew Scale"],["Tetera","Cuello de cisne manual"],["Además","V60, server, filtros, cuchara"]], precio:128.99, agotado:true },
     // ---- Moka ----
     { id:"moka", nombre:"Moka italiana", cat:"Moka", img:"moka",
       uso:"Café concentrado preparado en la cocina.",
@@ -360,8 +364,10 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
         <p class="uso">${esc(p.uso)}</p>
       </button>
       <div class="pie">
-        <span class="precio">${precioDe(p)}</span>
-        <a class="ordenar" href="${wa(p)}" target="_blank" rel="noopener" aria-label="Ordenar ${esc(p.nombre)} por WhatsApp">ORDENAR</a>
+        <span class="precio${p.agotado ? " tachado" : ""}">${precioDe(p)}</span>
+        ${p.agotado
+          ? `<span class="agotado">AGOTADO</span>`
+          : `<a class="ordenar" href="${wa(p)}" target="_blank" rel="noopener" aria-label="Ordenar ${esc(p.nombre)} por WhatsApp">ORDENAR</a>`}
       </div>
     </article>`).join("");
 
@@ -385,7 +391,15 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
     $("f-cat").textContent = p.cat; $("f-nombre").textContent = p.nombre; $("f-uso").textContent = p.uso;
     $("f-tabla").innerHTML = p.ficha.map(([k, v]) => `<div><span>${esc(k)}</span><span>${esc(v)}</span></div>`).join("");
     $("f-precio").textContent = precioDe(p);
-    $("f-pedir").href = wa(p);
+    $("f-precio").classList.toggle("tachado", !!p.agotado);
+    const pedir = $("f-pedir"), cond = dlg.querySelector(".condiciones");
+    if (p.agotado) {
+      pedir.removeAttribute("href"); pedir.classList.add("off"); pedir.classList.remove("azul"); pedir.textContent = "AGOTADO";
+      cond.innerHTML = `Escríbenos por <a href="${wa(p)}" target="_blank" rel="noopener">WhatsApp</a> para saber cuándo vuelve.`;
+    } else {
+      pedir.href = wa(p); pedir.classList.remove("off"); pedir.classList.add("azul"); pedir.textContent = "ORDENAR";
+      cond.textContent = "Pago por transferencia bancaria · Envío en 24 a 48 horas a todo Ecuador.";
+    }
     dlg.showModal();
   });
   $("f-minis").addEventListener("click", e => {
@@ -397,7 +411,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
   addEventListener("claude:export", e => e.detail.setRows(".grid", productos.map(p => ({
-    Producto: p.nombre, Categoría: p.cat, Uso: p.uso, Precio: precioDe(p), Pedido: wa(p)
+    Producto: p.nombre, Categoría: p.cat, Uso: p.uso, Precio: p.agotado ? "Agotado" : precioDe(p), Pedido: wa(p)
   }))));
 }
 </script>
