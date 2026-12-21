@@ -80,7 +80,7 @@ Precios en USD (2026-12-18).
 
 ## Pago y envío
 
-- Pago: transferencia bancaria.
+- Pago: transferencia bancaria o tarjeta de crédito (link de pago que se envía por WhatsApp).
 - Envíos a todo Ecuador en 24 a 48 horas.
 
 ## Pendiente

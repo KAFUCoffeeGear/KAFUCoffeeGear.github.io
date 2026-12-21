@@ -167,7 +167,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   <div class="hero">
   <section class="wrap portada">
     <h1>Coffee gear accesible para todos.</h1>
-    <p>Equipo para preparar mejor café en casa. Elige, revisa la ficha y ordénalo por WhatsApp. Pago por transferencia y envíos a todo Ecuador en 24 a 48 horas.</p>
+    <p>Equipo para preparar mejor café en casa. Elige, revisa la ficha y ordénalo por WhatsApp. Paga por transferencia bancaria o con tarjeta de crédito, y recíbelo en 24 a 48 horas en todo Ecuador.</p>
     <a class="ver" href="#productos">Ver productos ↓</a>
   </section>
   <div class="foto-portada"><img src="img/portada.jpg" alt="Estación de espresso con portafiltro de mango de madera, tamper y accesorios sobre una mesa de madera"></div>
@@ -184,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <ol class="pasos">
         <li><b>01</b><strong>Elige</strong><span>Toca el producto y revisa su ficha.</span></li>
         <li><b>02</b><strong>Ordena</strong><span>Toca ORDENAR: se abre WhatsApp con el producto ya escrito.</span></li>
-        <li><b>03</b><strong>Paga</strong><span>Por transferencia bancaria.</span></li>
+        <li><b>03</b><strong>Paga</strong><span>Por transferencia bancaria o con tarjeta de crédito: te enviamos un link de pago.</span></li>
         <li><b>04</b><strong>Recíbelo</strong><span>Enviamos a todo Ecuador en 24 a 48 horas.</span></li>
       </ol>
       <a class="pedir" href="https://wa.me/593980968962" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
@@ -211,7 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       <div class="tabla" id="f-tabla"></div>
       <div><p class="pc mono">Precio</p><p class="precio" id="f-precio"></p></div>
       <a class="pedir azul" id="f-pedir" target="_blank" rel="noopener">ORDENAR</a>
-      <p class="condiciones">Pago por transferencia bancaria · Envío en 24 a 48 horas a todo Ecuador.</p>
+      <p class="condiciones">Pago por transferencia bancaria o con tarjeta de crédito (link de pago) · Envío en 24 a 48 horas a todo Ecuador.</p>
     </div>
   </div>
 </dialog>
@@ -398,7 +398,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
       cond.innerHTML = `Escríbenos por <a href="${wa(p)}" target="_blank" rel="noopener">WhatsApp</a> para saber cuándo vuelve.`;
     } else {
       pedir.href = wa(p); pedir.classList.remove("off"); pedir.classList.add("azul"); pedir.textContent = "ORDENAR";
-      cond.textContent = "Pago por transferencia bancaria · Envío en 24 a 48 horas a todo Ecuador.";
+      cond.textContent = "Pago por transferencia bancaria o con tarjeta de crédito (link de pago) · Envío en 24 a 48 horas a todo Ecuador.";
     }
     dlg.showModal();
   });
