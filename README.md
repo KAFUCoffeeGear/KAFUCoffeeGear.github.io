@@ -30,7 +30,7 @@ Precios en USD (2026-12-18).
 | Producto | Precio |
 |---|---|
 | Estación de espresso (con accesorios, 2 fotos) | $69,99 |
-| Estación de espresso compacta | $37,99 |
+| Estación de espresso compacta | $24,99 |
 | Tamper 58 mm | $19,99 |
 | Portafiltro con mango de madera | $44,99 |
 | Knock box redondo | $29,99 |
@@ -39,7 +39,7 @@ Precios en USD (2026-12-18).
 | Tetera eléctrica cuello de cisne | $64,99 |
 | Tetera cuello de cisne de estufa | $44,99 |
 | Dripper V60 (plástico) | $10,99 |
-| Dripper tipo origami de cerámica | $39,99 |
+| Dripper tipo origami de cerámica | $29,99 |
 | Server 400 ml | $11,99 |
 | Cafetera Chemex de madera 400 ml | $24,99 |
 | Cafetera Chemex negra 600 ml | $27,99 |
