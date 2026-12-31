@@ -69,6 +69,9 @@ Precios en USD (2026-12-18).
 | Taza de cata blanca (por unidad) | $6,99 |
 | Balanza Brew Scale | $24,99 |
 | Balanza Brew Scale 2.0 | $39,99 |
+| Jarra para art latte 350 ml | $11,99 |
+| Jarra para art latte 600 ml | $14,99 |
+| Jarra para art latte 900 ml | $21,99 |
 
 ## Medidas
 
@@ -85,7 +88,7 @@ Precios en USD (2026-12-18).
 
 ## Pendiente
 
-- Productos por identificar: piezas blancas apiladas (foto), jarra para leche,
+- Productos por identificar: piezas blancas apiladas (foto),
   alfombrilla de barra y báscula que aparecen en las fotos.
 
 Diseño: sistema visual "La hoja del barista" (repositorio de diseño de Kafu, `DESIGN.md`).
