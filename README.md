@@ -48,6 +48,7 @@ Precios en USD (2026-12-18).
 | Filtros para Chemex cuadrados (40 u.) | $7,99 |
 | Prensa francesa | $17,99 |
 | Moka italiana | $34,99 |
+| Moka italiana doble | $45,99 |
 | Taza de vidrio doble fondo | $6,99 |
 | Vaso de vidrio doble fondo | $6,99 |
 | Vaso de vidrio montaña | $4,99 |
